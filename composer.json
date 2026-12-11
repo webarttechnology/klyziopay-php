@@ -1,0 +1,39 @@
+{
+    "name": "klyziopay/klyziopay-php",
+    "description": "KlyzioPay server SDK for PHP: payments, refunds, webhook endpoints, events and webhook signature verification.",
+    "type": "library",
+    "keywords": [
+        "klyziopay",
+        "payments",
+        "webhooks",
+        "sdk",
+        "api"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/webarttechnology/klyziopay-php",
+    "support": {
+        "issues": "https://github.com/webarttechnology/klyziopay-php/issues",
+        "source": "https://github.com/webarttechnology/klyziopay-php"
+    },
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "KlyzioPay\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "KlyzioPay\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
